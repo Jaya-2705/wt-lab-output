@@ -1,0 +1,525 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BIT 5th Semester Timetable</title>
+
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background: #F8FAFC;
+    margin: 20px;
+}
+
+h2, h3, p {
+    text-align: center;
+    margin: 5px;
+}
+
+h2 {
+    color: #34495E;
+}
+
+.container {
+    width: 100%;
+    overflow-x: auto;
+    background: #FFFFFF;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFFFFF;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #BFC9D4;
+    padding: 10px 5px;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* Table headings */
+
+th {
+    background: #E8EEF5;
+    color: #34495E;
+}
+
+/* Day colours */
+
+.day {
+    font-weight: bold;
+    color: #34495E;
+}
+
+.mon {
+    background: #EAF4FC;
+}
+
+.tue {
+    background: #EAF7EE;
+}
+
+.wed {
+    background: #FFF9E6;
+}
+
+.thur {
+    background: #FFF0E6;
+}
+
+.fri {
+    background: #F3ECFA;
+}
+
+.sat {
+    background: #FCEEEF;
+}
+
+/* Lab colours */
+
+.wt-lab {
+    background: #E1F0FA;
+    color: #315B78;
+    font-weight: bold;
+}
+
+.cns-lab {
+    background: #EEE5F7;
+    color: #594477;
+    font-weight: bold;
+}
+
+/* Tea break */
+
+.break {
+    background: #FFF1E6;
+    color: #9C6644;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Subject details */
+
+.details {
+    margin-top: 30px;
+    color: #34495E;
+}
+
+.details th {
+    background: #E8EEF5;
+}
+
+/* Print settings */
+
+@media print {
+    body {
+        background: white;
+        margin: 5px;
+    }
+
+    .container {
+        padding: 0;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>BANGALORE INSTITUTE OF TECHNOLOGY</h2>
+    <h3>5th SEMESTER CSE – SECTION B</h3>
+    <p>TIME TABLE</p>
+
+    <!-- MAIN TIMETABLE -->
+
+    <table>
+        <tr>
+            <th>DAYS</th>
+            <th>8:00<br>to<br>9:00</th>
+            <th>9:00<br>to<br>10:00</th>
+            <th>10:00<br>to<br>10:30</th>
+            <th>10:30<br>to<br>11:30</th>
+            <th>11:30<br>to<br>12:30</th>
+            <th>12:30<br>to<br>1:30</th>
+            <th>1:30<br>to<br>2:30</th>
+            <th>2:30<br>to<br>3:30</th>
+            <th>3:30<br>to<br>4:30</th>
+            <th>4:30<br>to<br>5:30</th>
+        </tr>
+
+        <!-- MONDAY -->
+
+        <tr>
+            <td class="day mon" rowspan="3">MON</td>
+            <td class="mon">CNS</td>
+            <td class="mon">TOC</td>
+            <td class="break" rowspan="18">TEA<br><br>BREAK</td>
+            <td class="mon">AI</td>
+            <td class="mon">SE</td>
+            <td class="mon">RM</td>
+            <td class="mon"></td>
+            <td class="mon"></td>
+            <td class="mon"></td>
+            <td class="mon"></td>
+        </tr>
+
+        <tr>
+            <td class="mon">KNP</td>
+            <td class="mon">SHG</td>
+            <td class="mon">MJ</td>
+            <td class="mon">MH</td>
+            <td class="mon"></td>
+            <td class="mon"></td>
+            <td class="mon"></td>
+            <td class="mon"></td>
+            <td class="mon"></td>
+        </tr>
+
+        <tr>
+            <td class="mon">S23</td>
+            <td class="mon">S23</td>
+            <td class="mon">S23</td>
+            <td class="mon">S23</td>
+            <td class="mon">S23</td>
+            <td class="mon"></td>
+            <td class="mon"></td>
+            <td class="mon"></td>
+            <td class="mon"></td>
+        </tr>
+
+        <!-- TUESDAY -->
+
+        <tr>
+            <td class="day tue" rowspan="3">TUE</td>
+            <td class="tue"></td>
+            <td class="tue"></td>
+            <td class="tue"></td>
+            <td class="tue"></td>
+            <td class="tue">AI</td>
+            <td class="tue">SE</td>
+            <td class="tue">TOC</td>
+            <td class="tue">CNS</td>
+            <td class="tue"></td>
+        </tr>
+
+        <tr>
+            <td class="tue"></td>
+            <td class="tue"></td>
+            <td class="tue"></td>
+            <td class="tue"></td>
+            <td class="tue">MJ</td>
+            <td class="tue">MH</td>
+            <td class="tue">SHG</td>
+            <td class="tue">KNP</td>
+            <td class="tue"></td>
+        </tr>
+
+        <tr>
+            <td class="tue"></td>
+            <td class="tue"></td>
+            <td class="tue"></td>
+            <td class="tue"></td>
+            <td class="tue">521</td>
+            <td class="tue">521</td>
+            <td class="tue">521</td>
+            <td class="tue">521</td>
+            <td class="tue"></td>
+        </tr>
+
+        <!-- WEDNESDAY -->
+
+        <tr>
+            <td class="day wed" rowspan="3">WED</td>
+            <td class="wed">RM</td>
+            <td class="wed">SE</td>
+            <td class="wed">TOC</td>
+            <td class="wed">AI</td>
+            <td class="wed"></td>
+            <td class="wt-lab">WT Lab</td>
+            <td class="cns-lab">CNS Lab</td>
+            <td class="wed"></td>
+            <td class="wed"></td>
+        </tr>
+
+        <tr>
+            <td class="wed"></td>
+            <td class="wed">MH</td>
+            <td class="wed">SHG</td>
+            <td class="wed">MJ</td>
+            <td class="wed"></td>
+            <td class="wt-lab">B1+B2</td>
+            <td class="cns-lab">B3+B4</td>
+            <td class="wed"></td>
+            <td class="wed"></td>
+        </tr>
+
+        <tr>
+            <td class="wed">S23</td>
+            <td class="wed">S23</td>
+            <td class="wed">523</td>
+            <td class="wed">523</td>
+            <td class="wed"></td>
+            <td class="wt-lab">503</td>
+            <td class="cns-lab">527A</td>
+            <td class="wed"></td>
+            <td class="wed"></td>
+        </tr>
+
+        <!-- THURSDAY -->
+
+        <tr>
+            <td class="day thur" rowspan="3">THUR</td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur">Online</td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+        </tr>
+
+        <tr>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur">EVS</td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+        </tr>
+
+        <tr>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur">KRS</td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+            <td class="thur"></td>
+        </tr>
+
+        <!-- FRIDAY -->
+
+        <tr>
+            <td class="day fri" rowspan="3">FRI</td>
+            <td class="wt-lab">WT Lab</td>
+            <td class="cns-lab">CNS Lab</td>
+            <td class="fri">TOC</td>
+            <td class="fri">CNS</td>
+            <td class="fri"></td>
+            <td class="fri">RM</td>
+            <td class="fri">SE</td>
+            <td class="fri"></td>
+            <td class="fri"></td>
+        </tr>
+
+        <tr>
+            <td class="wt-lab">B3+B4</td>
+            <td class="cns-lab">B1+B2</td>
+            <td class="fri">SHG</td>
+            <td class="fri">KNP</td>
+            <td class="fri"></td>
+            <td class="fri"></td>
+            <td class="fri">MH</td>
+            <td class="fri"></td>
+            <td class="fri"></td>
+        </tr>
+
+        <tr>
+            <td class="wt-lab">503</td>
+            <td class="cns-lab">527A</td>
+            <td class="fri">527C</td>
+            <td class="fri">527C</td>
+            <td class="fri"></td>
+            <td class="fri">527C</td>
+            <td class="fri">527C</td>
+            <td class="fri"></td>
+            <td class="fri"></td>
+        </tr>
+
+        <!-- SATURDAY -->
+
+        <tr>
+            <td class="day sat" rowspan="3">SAT</td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+        </tr>
+
+        <tr>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+        </tr>
+
+        <tr>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+            <td class="sat"></td>
+        </tr>
+
+    </table>
+
+    <!-- SUBJECT DETAILS -->
+
+    <h3 class="details">SUBJECT DETAILS</h3>
+
+    <table>
+        <tr>
+            <th>Sub Code</th>
+            <th>Subject</th>
+            <th>Faculty</th>
+        </tr>
+
+        <tr>
+            <td>BCS501</td>
+            <td>Software Engineering & Project Management (SE & PM)</td>
+            <td>Dr. Manjunath H</td>
+        </tr>
+
+        <tr>
+            <td>BCS502</td>
+            <td>Computer Networks & Security (CNS)</td>
+            <td>Prof. Prashanth Kumar K N</td>
+        </tr>
+
+        <tr>
+            <td>BCS503</td>
+            <td>Theory of Computation (TOC)</td>
+            <td>Prof. Sunanda H G</td>
+        </tr>
+
+        <tr>
+            <td>BCS505B</td>
+            <td>Artificial Intelligence (AI)</td>
+            <td>Dr. Madhan J</td>
+        </tr>
+
+        <tr>
+            <td>BCS506</td>
+            <td>Minor Project</td>
+            <td>Prof. Nethravathy V & Prof. Chaitra G</td>
+        </tr>
+
+        <tr>
+            <td>BRM507</td>
+            <td>Research Methodology and IPR (RM & IPR)</td>
+            <td>Dr. Preeth K H</td>
+        </tr>
+
+        <tr>
+            <td>BES508</td>
+            <td>Environmental Studies and Waste Management (ES & WM)</td>
+            <td>Dr. Suneetha K R</td>
+        </tr>
+
+        <tr>
+            <td>BNSS509</td>
+            <td>National Service Scheme (NSS)</td>
+            <td>Sports Dept.</td>
+        </tr>
+
+        <tr>
+            <td>BPE509</td>
+            <td>Physical Education (PE)</td>
+            <td>Sports Dept.</td>
+        </tr>
+
+        <tr>
+            <td>BYOG509</td>
+            <td>Yoga</td>
+            <td>Sports Dept.</td>
+        </tr>
+    </table>
+
+    <!-- LAB DETAILS -->
+
+    <h3 class="details">LAB BATCHES AND LAB INCHARGES</h3>
+
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Batches</th>
+            <th>Lab Incharges</th>
+        </tr>
+
+        <tr>
+            <td rowspan="2" class="cns-lab">CNS Lab</td>
+            <td class="cns-lab">B1+B2 (527A)</td>
+            <td>NKS+CHS+L3</td>
+        </tr>
+
+        <tr>
+            <td class="cns-lab">B3+B4 (527A)</td>
+            <td>BTH+KNP+L6</td>
+        </tr>
+
+        <tr>
+            <td rowspan="2" class="wt-lab">WT Lab</td>
+            <td class="wt-lab">B1+B2 (503)</td>
+            <td>NV+SHG+L5</td>
+        </tr>
+
+        <tr>
+            <td class="wt-lab">B3+B4 (503)</td>
+            <td>NV+SBG+L1</td>
+        </tr>
+    </table>
+
+    <!-- LAB SUBJECT CODES -->
+
+    <table>
+        <tr>
+            <th>Sub Code</th>
+            <th>Subject</th>
+            <th>Lab Incharges</th>
+        </tr>
+
+        <tr>
+            <td>BCS502</td>
+            <td>Computer Networks & Security</td>
+            <td>GHS+KNP</td>
+        </tr>
+
+        <tr>
+            <td>BCSL504</td>
+            <td>Web Technology Laboratory</td>
+            <td>ATN+SBG</td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>
