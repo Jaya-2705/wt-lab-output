@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WT Lab Programs</title>
+</head>
+<body>
+    <h1>Web Technology Lab Programs</h1>
+
+    <h3>Select a Program</h3>
+
+    <a href="html1.html">Program 1</a><br>
+    <a href="html2.html">Program 2</a><br>
+    <a href="html3.html">Program 3</a><br>
+    <a href="html4.html">Program 4</a><br>
+    <a href="html5.html">Program 5</a><br>
+    <a href="html6.html">Program 6</a><br>
+    <a href="html7.html">Program 7</a><br>
+    <a href="html9.html">Program 9</a><br>
+    <a href="html10.html">Program 10</a><br>
+
+</body>
+</html>
